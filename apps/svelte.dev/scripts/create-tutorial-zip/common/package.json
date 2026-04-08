@@ -8,9 +8,9 @@
 	},
 	"devDependencies": {
 		"@rollup/wasm-node": "^4.21.0",
-		"@sveltejs/kit": "^2.12.1",
+		"@sveltejs/kit": "^2.53.3",
 		"esbuild-wasm": "^0.21.5",
-		"svelte": "^5.0.0",
+		"svelte": "^5.55.2",
 		"vite": "^6"
 	},
 	"type": "module"
